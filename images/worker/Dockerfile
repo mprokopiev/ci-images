@@ -9,7 +9,7 @@ FROM ghcr.io/casey/just:${JUST_VERSION} AS just
 FROM ghcr.io/superfly/flyctl:${FLYCTL_VERSION} AS flyctl
 FROM smallstep/step-cli:${STEP_CLI_VERSION} AS step-cli
 FROM ghcr.io/cachix/secretspec:${SECRETSPEC_VERSION} AS secretspec
-FROM docker.io/alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+FROM docker.io/alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 RUN apk upgrade --no-cache \
     && apk add --no-cache \
     curl bash make nodejs npm python3 age sops yamllint \
